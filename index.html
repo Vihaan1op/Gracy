@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secret For My Cuttuuu 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  text-align: center;
+  overflow-x: hidden;
+  color: #333;
+}
+
+/* LOCK SCREEN */
+#lockScreen {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#lockScreen input {
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  margin: 10px;
+}
+
+#lockScreen button {
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+}
+
+/* MAIN CONTENT */
+.container {
+  display: none;
+  padding: 30px 20px;
+  max-width: 700px;
+  margin: auto;
+}
+
+.name {
+  font-family: 'Great Vibes', cursive;
+  font-size: 42px;
+  color: white;
+}
+
+.nickname {
+  color: #ffe6eb;
+  margin-bottom: 20px;
+}
+
+.photo {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  margin: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#yes {
+  background: #ff4d6d;
+  color: white;
+}
+
+#yes:hover {
+  transform: scale(1.1);
+}
+
+#no {
+  background: #ccc;
+}
+
+/* LETTER */
+.letter {
+  display: none;
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  margin-top: 25px;
+  line-height: 1.7;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.letter h2 {
+  font-family: 'Great Vibes', cursive;
+  color: #ff4d6d;
+  font-size: 34px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🔒 PASSWORD SCREEN -->
+<div id="lockScreen">
+  <h2 style="color:white;">Enter Our Secret 💌</h2>
+  <input type="password" id="password" placeholder="Secret Code">
+  <button onclick="unlock()">Unlock ❤️</button>
+</div>
+
+<!-- 💖 MAIN CONTENT -->
+<div class="container" id="mainContent">
+
+  <div class="name">Gracy Singh</div>
+  <div class="nickname">A.K.A My Cuttuuu 💕</div>
+
+  <img src="your-photo.jpg" class="photo">
+
+  <h3 style="color:white;">Will you be my Valentine? 💖</h3>
+
+  <button id="yes" onclick="yesClick()">Yes 🥰</button>
+  <button id="no" onmouseover="moveNo()">No 🙈</button>
+
+  <div class="letter" id="loveLetter">
+    <h2>My Dearest Gracy 💌</h2>
+    <p>
+      The day I held you in my arms,
+      I felt like I was holding my entire world.
+    </p>
+    <p>
+      You are my peace, my happiness,
+      and my forever.Gracy I Love You ,hamesha bs tera he bnkr rhna h bs ,
+      porri duniya chodhne ke liye taiyaar hu agar tu saath ho to
+      mujhe tera ek haath mere dil pr 
+      tera sar mere kandhe pr 
+      tere doosre haath mere haatho mei
+      or tu hamesha mere saath chale ilyyyyyy
+    </p>
+    <p>
+      Not just today. Not just this Valentine’s.
+      But always.
+    </p>
+    <p><strong>— Yours, Vihaan 💖</strong></p>
+
+    <button onclick="alert('Forever it is 💍❤️')">Forever? 💍</button>
+  </div>
+
+</div>
+
+<script>
+/* 🔐 CHANGE PASSWORD HERE */
+function unlock() {
+  const pass = document.getElementById("password").value;
+  if (pass === "my cuty lil baby") {
+    document.getElementById("lockScreen").style.display = "none";
+    document.getElementById("mainContent").style.display = "block";
+  } else {
+    alert("Wrong secret 😜");
+  }
+}
+
+function yesClick() {
+  document.getElementById("loveLetter").style.display = "block";
+  window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+}
+
+function moveNo() {
+  const btn = document.getElementById("no");
+  btn.style.position = "absolute";
+  btn.style.left = Math.random() * 80 + "%";
+  btn.style.top = Math.random() * 80 + "%";
+}
+</script>
+
+</body>
+</html>
